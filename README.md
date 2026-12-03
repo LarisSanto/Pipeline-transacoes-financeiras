@@ -41,7 +41,7 @@ Este projeto simula um ambiente corporativo de engenharia de dados, focado em co
 * Controle de Versão: Git & GitHub
 
 <br>
-
+ 
 ### Estrutura do Repositório
 
 ```text
